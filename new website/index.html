@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fresh Grocery Delivery</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Home Section -->
+  <section id="home" class="home-section">
+    <div class="overlay">
+      <h1 class="fade-in">🍎 Fresh Grocery Delivery</h1>
+      <p class="fade-in delay-1">Get fresh fruits and vegetables delivered to your doorstep!</p>
+      <button class="fade-in delay-2" onclick="showStores()">Start Shopping 🛒</button>
+    </div>
+  </section>
+
+  <!-- Store Selection & Order Section -->
+  <main id="mainContent" style="display: none;">
+    <header>
+      <p id="headerText" class="fade-in">Click a store to see fresh fruits & vegetables!</p>
+    </header>
+
+    <div id="storeSelection" class="store-list fade-in">
+      <div class="store" onclick="selectStore('GreenMart')">GreenMart</div>
+      <div class="store" onclick="selectStore('FreshFarm')">FreshFarm</div>
+      <div class="store" onclick="selectStore('VeggieHub')">VeggieHub</div>
+    </div>
+
+    <div id="orderSection" style="display: none;" class="fade-in order-background">
+      <h2 id="storeName"></h2>
+      <h3>Select Items:</h3>
+      <div id="itemsList" class="items-list"></div>
+
+      <form id="orderForm">
+        <label>
+          Full Name:
+          <input type="text" name="name" required>
+        </label>
+        <label>
+          Address:
+          <input type="text" name="address" required>
+        </label>
+        <label>
+          Phone Number:
+          <input type="tel" name="phone" required pattern="[0-9]{10}">
+        </label>
+        <button type="submit">Submit Order</button>
+      </form>
+      <p id="confirmation"></p>
+      <button id="backButton">⬅ Back to Stores</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
